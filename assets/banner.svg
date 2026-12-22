@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-label="NDS0607 banner">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#060A14"/>
+      <stop offset="0.55" stop-color="#0C1526"/>
+      <stop offset="1" stop-color="#111C33"/>
+    </linearGradient>
+    <linearGradient id="title" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#67E8F9"/>
+      <stop offset="0.5" stop-color="#818CF8"/>
+      <stop offset="1" stop-color="#C084FC"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22D3EE"/>
+      <stop offset="1" stop-color="#8B5CF6"/>
+    </linearGradient>
+    <radialGradient id="glowCyan" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#22D3EE" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowViolet" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#8B5CF6" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowBlue" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#3B82F6" stop-opacity="0.4"/>
+      <stop offset="1" stop-color="#3B82F6" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#94A3B8" stroke-opacity="0.08" stroke-width="1"/>
+    </pattern>
+    <clipPath id="round">
+      <rect x="0" y="0" width="1200" height="260" rx="22"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#round)">
+    <rect width="1200" height="260" fill="url(#bg)"/>
+    <rect width="1200" height="260" fill="url(#grid)"/>
+    <circle cx="1020" cy="30" r="230" fill="url(#glowCyan)"/>
+    <circle cx="1130" cy="250" r="220" fill="url(#glowViolet)"/>
+    <circle cx="760" cy="240" r="180" fill="url(#glowBlue)"/>
+    <circle cx="70" cy="10" r="150" fill="url(#glowBlue)" opacity="0.6"/>
+
+    <!-- decorative code glyph -->
+    <text x="1128" y="96" text-anchor="end" font-family="Consolas, 'JetBrains Mono', Menlo, monospace" font-size="84" font-weight="700" fill="#E2E8F0" fill-opacity="0.07">&lt;/&gt;</text>
+
+    <!-- top badge -->
+    <g transform="translate(64,48)">
+      <rect x="0" y="0" width="150" height="28" rx="14" fill="#22D3EE" fill-opacity="0.08" stroke="#22D3EE" stroke-opacity="0.45" stroke-width="1"/>
+      <circle cx="16" cy="14" r="4" fill="#34D399"/>
+      <text x="28" y="19" font-family="Consolas, 'JetBrains Mono', Menlo, monospace" font-size="12" letter-spacing="2.2" fill="#7DD3FC">HELLO, WORLD</text>
+    </g>
+
+    <!-- title: 改名字就改这里的 NDS0607（出现两处） -->
+    <text x="62" y="150" font-family="'Segoe UI', 'PingFang SC', 'Microsoft YaHei', Arial, sans-serif" font-size="78" font-weight="800" letter-spacing="1" fill="url(#title)">NDS0607</text>
+    <!-- 替换处 2：aria-label 里的 NDS0607 仅供无障碍阅读，可一并改 -->
+
+    <text x="66" y="190" font-family="'Segoe UI', 'PingFang SC', 'Microsoft YaHei', Arial, sans-serif" font-size="21" fill="#A5B4CB" letter-spacing="0.5">Welcome to my GitHub space</text>
+
+    <rect x="66" y="208" width="104" height="4" rx="2" fill="url(#bar)"/>
+
+    <!-- right side: code editor dots + terminal lines -->
+    <g transform="translate(916,36)">
+      <rect x="0" y="0" width="236" height="186" rx="14" fill="#0B1324" fill-opacity="0.72" stroke="#94A3B8" stroke-opacity="0.22" stroke-width="1"/>
+      <circle cx="20" cy="18" r="4" fill="#F87171" fill-opacity="0.85"/>
+      <circle cx="34" cy="18" r="4" fill="#FBBF24" fill-opacity="0.85"/>
+      <circle cx="48" cy="18" r="4" fill="#34D399" fill-opacity="0.85"/>
+      <line x1="0" y1="34" x2="236" y2="34" stroke="#94A3B8" stroke-opacity="0.14"/>
+      <text x="18" y="62" font-family="Consolas, 'JetBrains Mono', Menlo, monospace" font-size="12.5" fill="#7DD3FC">const dev = {</text>
+      <text x="18" y="84" font-family="Consolas, 'JetBrains Mono', Menlo, monospace" font-size="12.5" fill="#C4B5FD">  name: <tspan fill="#A7F3D0">"NDS0607"</tspan>,</text>
+      <text x="18" y="106" font-family="Consolas, 'JetBrains Mono', Menlo, monospace" font-size="12.5" fill="#C4B5FD">  focus: <tspan fill="#A7F3D0">"build &amp; share"</tspan>,</text>
+      <text x="18" y="128" font-family="Consolas, 'JetBrains Mono', Menlo, monospace" font-size="12.5" fill="#C4B5FD">  status: <tspan fill="#A7F3D0">"learning"</tspan></text>
+      <text x="18" y="150" font-family="Consolas, 'JetBrains Mono', Menlo, monospace" font-size="12.5" fill="#7DD3FC">};</text>
+      <rect x="18" y="162" width="9" height="14" fill="#67E8F9" fill-opacity="0.85"/>
+    </g>
+  </g>
+</svg>
