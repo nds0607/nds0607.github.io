@@ -53,7 +53,7 @@
     </g>
 
     <!-- title: 改名字就改这里的 NDS0607（出现两处） -->
-    <text x="62" y="150" font-family="'Segoe UI', 'PingFang SC', 'Microsoft YaHei', Arial, sans-serif" font-size="78" font-weight="800" letter-spacing="1" fill="url(#title)">NDS0607</text>
+    <text x="62" y="150" font-family="'Segoe UI', 'PingFang SC', 'Microsoft YaHei', Arial, sans-serif" font-size="78" font-weight="800" letter-spacing="1" fill="url(#title)">牛大圣</text>
     <!-- 替换处 2：aria-label 里的 NDS0607 仅供无障碍阅读，可一并改 -->
 
     <text x="66" y="190" font-family="'Segoe UI', 'PingFang SC', 'Microsoft YaHei', Arial, sans-serif" font-size="21" fill="#A5B4CB" letter-spacing="0.5">Welcome to my GitHub space</text>
