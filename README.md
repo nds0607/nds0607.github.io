@@ -1,7 +1,7 @@
 <!-- ===== 顶部渐变横幅（直接用的仓库内 assets/banner.svg，不依赖外网图床；要改名就改 banner.svg 里的文字） ===== -->
 <div align="center">
   <a href="https://github.com/NDS0607">
-    <img src="assets/banner.svg" alt="NDS0607 banner" width="100%" />
+    <img src="assets/banner.svg" alt="牛大圣 banner" width="100%" />
   </a>
 
 <!-- ===== 打字动效（lines= 里用分号隔开多行，空格写成 +，不要用中文标点） ===== -->
