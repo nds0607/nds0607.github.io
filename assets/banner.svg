@@ -49,7 +49,7 @@
     <g transform="translate(64,48)">
       <rect x="0" y="0" width="150" height="28" rx="14" fill="#22D3EE" fill-opacity="0.08" stroke="#22D3EE" stroke-opacity="0.45" stroke-width="1"/>
       <circle cx="16" cy="14" r="4" fill="#34D399"/>
-      <text x="28" y="19" font-family="Consolas, 'JetBrains Mono', Menlo, monospace" font-size="12" letter-spacing="2.2" fill="#7DD3FC">HELLO, WORLD</text>
+      <text x="28" y="19" font-family="Consolas, 'JetBrains Mono', Menlo, monospace" font-size="12" letter-spacing="2.2" fill="#7DD3FC">HELLO, FRIEND</text>
     </g>
 
     <!-- title: 改名字就改这里的 NDS0607（出现两处） -->
