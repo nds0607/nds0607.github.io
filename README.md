@@ -104,8 +104,6 @@
 
 ## 📦 我在折腾什么
 
-- **Ruyi 主题** —— 自研 WordPress 主题
-- **牛大圣的博客** —— [blog.wcld.top](http://blog.wcld.top)，记录技术与生活
 - **nds.cool** —— 自建服务器，博客和实验项目的落脚点
 - **nds0607.github.io** —— 基于 GitHub Pages 的个人主页
 - **AI 应用实践** —— 把大模型接到真实场景里的小工具、小实验（持续更新中）
