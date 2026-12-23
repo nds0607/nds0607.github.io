@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-label="NDS0607 banner">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-label="牛大圣 banner">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#060A14"/>
@@ -49,14 +49,13 @@
     <g transform="translate(64,48)">
       <rect x="0" y="0" width="150" height="28" rx="14" fill="#22D3EE" fill-opacity="0.08" stroke="#22D3EE" stroke-opacity="0.45" stroke-width="1"/>
       <circle cx="16" cy="14" r="4" fill="#34D399"/>
-      <text x="28" y="19" font-family="Consolas, 'JetBrains Mono', Menlo, monospace" font-size="12" letter-spacing="2.2" fill="#7DD3FC">HELLO, FRIEND</text>
+      <text x="28" y="19" font-family="Consolas, 'JetBrains Mono', Menlo, monospace" font-size="12" letter-spacing="2.2" fill="#7DD3FC">HELLO, WORLD</text>
     </g>
 
-    <!-- title: 改名字就改这里的 NDS0607（出现两处） -->
-    <text x="62" y="150" font-family="'Segoe UI', 'PingFang SC', 'Microsoft YaHei', Arial, sans-serif" font-size="78" font-weight="800" letter-spacing="1" fill="url(#title)">牛大圣</text>
-    <!-- 替换处 2：aria-label 里的 NDS0607 仅供无障碍阅读，可一并改 -->
+    <!-- title -->
+    <text x="62" y="150" font-family="'Segoe UI', 'PingFang SC', 'Microsoft YaHei', Arial, sans-serif" font-size="78" font-weight="800" letter-spacing="2" fill="url(#title)">牛大圣</text>
 
-    <text x="66" y="190" font-family="'Segoe UI', 'PingFang SC', 'Microsoft YaHei', Arial, sans-serif" font-size="21" fill="#A5B4CB" letter-spacing="0.5">Welcome to my GitHub space</text>
+    <text x="66" y="190" font-family="'Segoe UI', 'PingFang SC', 'Microsoft YaHei', Arial, sans-serif" font-size="21" fill="#A5B4CB" letter-spacing="0.5">AI 应用探索者 · 广电网络技术人</text>
 
     <rect x="66" y="208" width="104" height="4" rx="2" fill="url(#bar)"/>
 
@@ -68,9 +67,9 @@
       <circle cx="48" cy="18" r="4" fill="#34D399" fill-opacity="0.85"/>
       <line x1="0" y1="34" x2="236" y2="34" stroke="#94A3B8" stroke-opacity="0.14"/>
       <text x="18" y="62" font-family="Consolas, 'JetBrains Mono', Menlo, monospace" font-size="12.5" fill="#7DD3FC">const dev = {</text>
-      <text x="18" y="84" font-family="Consolas, 'JetBrains Mono', Menlo, monospace" font-size="12.5" fill="#C4B5FD">  name: <tspan fill="#A7F3D0">"牛大圣"</tspan>,</text>
-      <text x="18" y="106" font-family="Consolas, 'JetBrains Mono', Menlo, monospace" font-size="12.5" fill="#C4B5FD">  focus: <tspan fill="#A7F3D0">"AI &amp; 应用"</tspan>,</text>
-      <text x="18" y="128" font-family="Consolas, 'JetBrains Mono', Menlo, monospace" font-size="12.5" fill="#C4B5FD">  status: <tspan fill="#A7F3D0">"学无止境"</tspan></text>
+      <text x="18" y="84" font-family="Consolas, 'JetBrains Mono', Menlo, 'Microsoft YaHei', monospace" font-size="12.5" fill="#C4B5FD">  name: <tspan fill="#A7F3D0">"牛大圣"</tspan>,</text>
+      <text x="18" y="106" font-family="Consolas, 'JetBrains Mono', Menlo, monospace" font-size="12.5" fill="#C4B5FD">  focus: <tspan fill="#A7F3D0">"AI applications"</tspan>,</text>
+      <text x="18" y="128" font-family="Consolas, 'JetBrains Mono', Menlo, monospace" font-size="12.5" fill="#C4B5FD">  status: <tspan fill="#A7F3D0">"learning"</tspan></text>
       <text x="18" y="150" font-family="Consolas, 'JetBrains Mono', Menlo, monospace" font-size="12.5" fill="#7DD3FC">};</text>
       <rect x="18" y="162" width="9" height="14" fill="#67E8F9" fill-opacity="0.85"/>
     </g>
